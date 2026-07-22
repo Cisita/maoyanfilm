@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 猫眼品牌色 -->
+    <color name="maoyan_red">#F03D37</color>
+    <color name="maoyan_blue">#3C9FE6</color>
+
+    <!-- 底部导航文字/图标颜色（选中/未选中） -->
+    <color name="nav_selected">#F03D37</color>
+    <color name="nav_unselected">#999999</color>
+
+    <!-- 评分文字颜色 -->
+    <color name="score_text">#FFB400</color>
+
+    <!-- 背景色 -->
+    <color name="bg_gray">#F5F5F5</color>
+</resources>

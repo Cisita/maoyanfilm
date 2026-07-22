@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">猫眼电影</string>
+    <string name="label_score">评分 </string>
+    <string name="label_no_score">暂无评分</string>
+    <string name="label_wish">%d人想看</string>
+    <string name="label_search_hint">🔍 搜索电影、影院</string>
+    <string name="label_hot">正在热映</string>
+    <string name="label_coming">即将上映</string>
+    <string name="label_expected">近期最受期待</string>
+    <string name="label_top_rated">最受好评电影</string>
+    <string name="label_all">全部 ></string>
+    <string name="label_city_select">选择城市</string>
+    <string name="label_hot_cities">热门城市</string>
+    <string name="label_all_cities">全部城市</string>
+    <string name="label_cancel">取消</string>
+    <string name="btn_buy">立即购票</string>
+    <string name="label_cinema">影院</string>
+    <string name="label_show">演出</string>
+    <string name="label_mine">我的</string>
+    <string name="label_movie">电影</string>
+</resources>
